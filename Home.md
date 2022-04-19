@@ -5,9 +5,13 @@ This wiki will give server admins a breakdown of all the adjustable "knobs" that
 This values are found in the warlords_constants.inc file which contains most of the values that can be edited quickly 
 
 #define WL_RESPAWN_MARKERS_CNT 20
+
 Unknown what this does
+
 #define WL_ZONE_RESTRICTION_KILL_TIMEOUT_INFANTRY 5
+
  Time before Inf will die when entering a No Go zone
+
 #define WL_ZONE_RESTRICTION_KILL_TIMEOUT_VEHICLES 15
  Time before Vehicles will die when entering a No Go zone
 #define WL_ZONE_RESTRICTION_KILL_TIMEOUT_AIRCRAFT 5
