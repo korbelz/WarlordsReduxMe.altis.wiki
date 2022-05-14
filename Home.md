@@ -281,3 +281,7 @@ not fully tested
  
 //Bell curve model, 125 = avg of 75 height + Min Height value. Game deafults to roughly 135 AGL
 
+#define RD_VIC_RANDOM_AI_SPAWNS 4
+
+//Random number of AI vics that can spawn in a zone 0 to <value given>; default 4
+
