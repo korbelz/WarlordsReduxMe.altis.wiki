@@ -1,6 +1,6 @@
 This values are found in the warlords_constants.inc file which contains most of the values that can be edited quickly 
 
-#define WL_RESPAWN_MARKERS_CNT 20
+### #define WL_RESPAWN_MARKERS_CNT 20
 
 Unknown what this does
 
