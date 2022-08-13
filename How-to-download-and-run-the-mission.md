@@ -1,4 +1,4 @@
-## How to download the mission to run locall
+## How to download the mission to run locally
 
 On this github page press the <> code button on top of the page.
 
