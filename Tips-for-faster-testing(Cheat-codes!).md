@@ -4,6 +4,8 @@ To access the debug console when you are playing locally, Press esc key.
 
 to access the debug console on a server you'll need to type #login admin password in the chat box, then press esc.
 
+Example: #login 1234
+
 global execute works fine for both these commands.  
 
 To swap between commands you've entered press the page down key.
