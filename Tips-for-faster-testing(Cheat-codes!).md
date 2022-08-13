@@ -2,7 +2,7 @@ The following codes can be used in the debug console to greatly speed up your te
 
 To access the debug console when you are playing locally, Press esc key. 
 
-to access the debug console on a server you'll need to type #login <admin password> in the chat box, then press esc.
+to access the debug console on a server you'll need to type #login admin password in the chat box, then press esc.
 
 global execute works fine for both these commands.  
 
