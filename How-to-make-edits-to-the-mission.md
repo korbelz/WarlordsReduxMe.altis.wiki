@@ -38,17 +38,24 @@ Once the changes are on your "fork" you submit a pull request to the project you
 
 this file is the file to adjust what players can buy and the cost of each item
 
-typing // infront of an item will "remove" it from the buy list
-example: //class B_UGV_02_Demining_F	{cost = 4500;	requirements[]={};};// "UGAS demining"
+typing // infront of an item will "remove" it from the buy list.
+
+example: //class B_UGV_02_Demining_F	
 
 The ID for all vanilla assets can be found here: 
 https://community.bistudio.com/wiki/Arma_3:_CfgVehicles_WEST
 
 requirements section can restrict the zone something will be able to spawn in. Added new zone settings can be done in the editor by clicking on the zone.
-example: requirements[]={"H"}; "H" is the ID in zone setting for helipad
+
+example: requirements[]={"H"}; 
+
+"H" is the ID in zone setting for helipad
+
 Current zone ID as of writing: H = helipad A = Airfield W = Harbor S = Sea/naval zone C = Carrier
 
+
 offset. This is only needed for items spawned in the defense menu it makes sure the item doesn't land on the player and kill them.
+
 example: offset[]={0, 6, 0}; First value is left/right, 2nd value in forward back, last value is up/down. So that example code spawns the item 6 meters in front of the player.  
 
 ## Warlords_constants.inc 
