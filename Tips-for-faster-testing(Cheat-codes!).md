@@ -16,3 +16,8 @@ This code will kill all the indy on the map. Code by Marii.
 This code will give you max CP. Code by Gamerdad. 
 
 player setVariable ["BIS_WL_funds", 50000];
+
+
+## How to teleport
+
+Shift+alt mouse click on map
