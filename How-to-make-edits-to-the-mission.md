@@ -34,6 +34,8 @@ Upload your changes(push) to github. Using a desktop app like github desktop mak
 
 Once the changes are on your "fork" you submit a pull request to the project you wanted to make a change for. 
 
+Guides for github desktop: https://docs.github.com/en/desktop
+
 ## Requisition.inc 
 
 this file is the file to adjust what players can buy and the cost of each item
