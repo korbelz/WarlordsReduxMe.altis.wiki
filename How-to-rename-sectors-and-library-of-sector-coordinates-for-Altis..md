@@ -2,6 +2,7 @@ createLocation command
 
 https://community.bistudio.com/wiki/createLocation
 
+# Code and where to place it
 Example: 
 
 **_location = createLocation ["NameCity", [18803.1,22363.6,0], 30, 30];** 
