@@ -19,6 +19,8 @@ This code will give you max CP. Code by Gamerdad.
 
 player setVariable ["BIS_WL_funds", 50000];
 
+use PGDN(page down key) to cycle between command in the debug console
+
 
 ## How to teleport
 
