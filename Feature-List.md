@@ -23,4 +23,4 @@
 - Added mobile radar/laser targeting vehicle to support GCI/JTAC players 
 - Toggleable thermal system for aircraft/helis/vehicles 
 - AI is more aggressive and can conduct limited counter attacks(same skill level though so no aimbot AI)
-- Random start times and weather.(90% day starts) 
+- Random start times and weather(thanks Champ-1). 90% day starts. This is a configurable system.
