@@ -1,0 +1,26 @@
+## Warlords Redux Miller Edition Feature List
+
+- Base line Redux with no additional scripts
+- unlockable vehicles and equipment tech tree via sector control
+   - ex: Naval weapons like CIWS/VLS are unlocked by controlling naval zone, Arty/MLRS are unlocked via controlling one of the "off map" fire bases.
+- Team balance system that adjusts passive CP payouts
+- Very basic anti-afk system
+- Fixed and rotary wing UAVs/UCAVs.
+- Cross Faction equipment
+- Tractors...they even come in multiple colors!
+- Configurable and dynamic numbers of AI controlled vehicles in Indy/bluefor/opfor zones
+- Configurable and dynamic numbers of AI controlled aircraft/helis in Indy/bluefor/opfor zones
+- Configurable and dynamic numbers of AI controlled boats in Indy zones
+- Added underwater combat and AI drivers in naval zones.
+- Added huron/taru slingload pods for easy FOB setup and carrier operations
+- All sectors have proper names...Korbville is my personal favorite. This is a configurable system. 
+- Fixed terrain around Selkano airfield to be compatible with all AI aircraft(thanks Marii)
+- Fixed terrain around Ammolofi airfield for ease of use(thanks Marii)
+- Added two "carrier support zones" for ease of use of the pier side aircraft carriers
+- Added ocean going carrier...just because its cool
+- Added GCI style radar for aircraft/helis
+- Added A2/AD around enemy controlled sectors for more engaged flying
+- Added mobile radar/laser targeting vehicle to support GCI/JTAC players 
+- Toggleable thermal system for aircraft/helis/vehicles 
+- AI is more aggressive and can conduct limited counter attacks(same skill level though so no aimbot AI)
+- Random start times and weather.(90% day starts) 
