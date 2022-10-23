@@ -12,7 +12,7 @@
 - Configurable and dynamic numbers of AI controlled aircraft/helis in Indy/bluefor/opfor zones. bluefor/opfor AI defenders has an on/off toggle.
 - Configurable and dynamic numbers of AI controlled boats in Indy zones
 - Added underwater combat and AI drivers in naval zones.
-- Added huron/taru slingload pods for easy FOB setup and carrier operations
+- Added huron/taru slingload pods for easy FOB setup and carrier operations(Thanks Satan)
 - All sectors have proper names...Korbville is my personal favorite. This is a configurable system. 
 - Fixed terrain around Selkano airfield to be compatible with all AI aircraft(thanks Marii)
 - Fixed terrain around Ammolofi airfield for ease of use(thanks Marii)
