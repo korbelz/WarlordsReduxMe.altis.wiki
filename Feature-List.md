@@ -8,8 +8,8 @@
 - Fixed and rotary wing UAVs/UCAVs.
 - Cross Faction equipment
 - Tractors...they even come in multiple colors!
-- Configurable and dynamic numbers of AI controlled vehicles in Indy/bluefor/opfor zones
-- Configurable and dynamic numbers of AI controlled aircraft/helis in Indy/bluefor/opfor zones
+- Configurable and dynamic numbers of AI controlled vehicles in Indy/bluefor/opfor zones. bluefor/opfor AI defenders has an on/off toggle. 
+- Configurable and dynamic numbers of AI controlled aircraft/helis in Indy/bluefor/opfor zones. bluefor/opfor AI defenders has an on/off toggle.
 - Configurable and dynamic numbers of AI controlled boats in Indy zones
 - Added underwater combat and AI drivers in naval zones.
 - Added huron/taru slingload pods for easy FOB setup and carrier operations
@@ -18,7 +18,7 @@
 - Fixed terrain around Ammolofi airfield for ease of use(thanks Marii)
 - Added two "carrier support zones" for ease of use of the pier side aircraft carriers
 - Added ocean going carrier...just because its cool
-- Added GCI style radar for aircraft/helis
+- Added GCI style radar for aircraft/helis. This is a configurable system.
 - Added A2/AD around enemy controlled sectors for more engaged flying
 - Added mobile radar/laser targeting vehicle to support GCI/JTAC players 
 - Toggleable thermal system for aircraft/helis/vehicles 
