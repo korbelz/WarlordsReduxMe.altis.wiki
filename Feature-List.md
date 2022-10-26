@@ -3,7 +3,7 @@
 - Base line Redux with no additional scripts(Original Redux written by Jezuro) 
 - unlockable vehicles and equipment tech tree via sector control. This is configurable in the requisitions.inc file.
    - ex: Naval weapons like CIWS/VLS are unlocked by controlling naval zone, Artillery/MLRS are unlocked via controlling one of the "off map" fire bases.
-- Team balance system that adjusts passive CP payouts
+- Team balance system that adjusts passive CP payouts. This is configurable.
 - Very basic anti-afk system
 - Fixed and rotary wing UAVs/UCAVs.
 - Cross Faction equipment
