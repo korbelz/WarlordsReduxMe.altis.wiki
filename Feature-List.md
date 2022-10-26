@@ -1,7 +1,7 @@
 ## Warlords Redux Miller Edition Feature List
 
 - Base line Redux with no additional scripts(Original Redux written by Jezuro) 
-- unlockable vehicles and equipment tech tree via sector control
+- unlockable vehicles and equipment tech tree via sector control. This is configurable in the requisitions.inc file.
    - ex: Naval weapons like CIWS/VLS are unlocked by controlling naval zone, Arty/MLRS are unlocked via controlling one of the "off map" fire bases.
 - Team balance system that adjusts passive CP payouts
 - Very basic anti-afk system
