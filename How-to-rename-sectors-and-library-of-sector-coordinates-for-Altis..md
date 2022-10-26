@@ -35,7 +35,7 @@ I currently place these new sectors at the start of WL2_sectorsInitClient.sqf
 
 [7132.91,11093.2,0] Edessa
 
-[8275.26,10904,0] Sector #58
+[8275.26,10904,0] Sector #58(Korbville)
 
 [9012.78,12019.1,0] Zaros
 
