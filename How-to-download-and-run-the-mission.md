@@ -9,7 +9,7 @@ Download as zip.
 unzip the file to your arma 3 profile mission folder.
 normal location: C:\Users\<your name here>\Documents\Arma 3\missions
 
-if you don't have a mission folder, right click then create new folder and name it mission.
+if you don't have a mission folder, right click then create new folder and name it missions.
 
 The mission you downloaded is specific to the profile you downloaded it to. The example above is for the default profile when you installed arma the first time. If you prefer to play/edit the mission on a different profile download the file here: 
 Other profile location:  C:\Users\<your name>\Documents\Arma 3 - Other Profiles\<profile name>\missions
