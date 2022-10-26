@@ -73,7 +73,7 @@ I currently place these new sectors at the start of WL2_sectorsInitClient.sqf
 
 [17860.2,18097.2,0] Kalithea
 
-[18732.9,22386.4,0] Sector #72(north naval base)
+[18732.9,22386.4,0] Sector #72(Nuketown)
 
 [14487,17638.2,0] Gravia
 
@@ -103,7 +103,7 @@ I currently place these new sectors at the start of WL2_sectorsInitClient.sqf
 
 [9209.92,21571.7,0] NE airfield(Ammolofi Airbase)
 
-[15619.2,4537.46,0] Sector #73(south naval base)
+[15619.2,4537.46,0] Sector #73(USS Deathstar)
 
 [26956.5,24745.5,0] Molos Airfield
 
