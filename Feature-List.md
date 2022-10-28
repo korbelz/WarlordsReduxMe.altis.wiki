@@ -24,4 +24,5 @@
 - Toggleable thermal system for aircraft/helis/vehicles 
 - AI is more aggressive and can conduct limited counter attacks(same skill level though so no aimbot AI)
 - Random start times and weather(thanks Champ-1). 90% day starts. This is a configurable system.
-- Full patch notes: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/version_57.1.028.txt
+- Configurable Dynamic AI buddy system. 
+- Full patch notes: can be found on main page in file: version_57.1.0XX.txt
