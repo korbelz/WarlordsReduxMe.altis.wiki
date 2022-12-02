@@ -10,7 +10,9 @@ Example:
 **_location setText "Player town";**
 
 
-I currently place these new sectors at the start of WL2_sectorsInitClient.sqf
+I currently place these new sectors at the start of WL2_sectorsInitClient.sqf. Example can be found here:
+
+https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/client/WL2_sectorsInitClient.sqf
 
 # Library of coordinates for most sectors on Altis:
 [2949.7,11008,0] Fire base West
