@@ -10,7 +10,7 @@
 - Tractors...they even come in multiple colors!
 - Configurable and dynamic numbers of AI controlled vehicles in Indy/bluefor/opfor zones. bluefor/opfor AI defenders has an on/off toggle. 
 - Configurable and dynamic numbers of AI controlled aircraft/helis in Indy/bluefor/opfor zones. bluefor/opfor AI defenders has an on/off toggle.
-- Configurable and dynamic numbers of AI controlled boats in Indy zones
+- Configurable and dynamic numbers of AI controlled boats in naval zones
 - Added underwater combat and AI drivers in naval zones.
 - Added huron/taru slingload pods for easy FOB setup and carrier operations(Thanks Satan)
 - All sectors have proper names...Korbville is my personal favorite. This is a configurable system. 
