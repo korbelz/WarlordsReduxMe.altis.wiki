@@ -19,7 +19,8 @@
 - Added two "carrier support zones" for ease of use of the pier side aircraft carriers
 - Added ocean going carrier...just because its cool
 - Added GCI style radar for aircraft/helis. This is a configurable system.
-- Added A2/AD around enemy controlled sectors for more engaged flying
+- Added A2/AD(Anti-access/Area denial) around enemy controlled sectors for more engaged flying.
+- Added a transition altitude. Aircraft flying at IFR flight levels are not effected by A2/AD system. This is configurable. 
 - Added mobile radar/laser targeting vehicle to support GCI/JTAC players 
 - Toggleable thermal system for aircraft/helis/vehicles 
 - AI is more aggressive and can conduct limited counter attacks(same skill level though so no aimbot AI)
