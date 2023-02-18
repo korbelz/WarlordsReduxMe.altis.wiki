@@ -26,4 +26,5 @@
 - AI is more aggressive and can conduct limited counter attacks(same skill level though so no aimbot AI)
 - Random start times and weather(thanks Champ-1). 90% day starts. This is a configurable system.
 - Configurable Dynamic AI buddy system. 
+- Arsenal removed to prevent dupes/exploits. Customizable weapon crates(AAF crates) added to allow players to pick popular loadouts. 
 - Full patch notes: can be found on main page in file: version_57.1.0XX.txt
