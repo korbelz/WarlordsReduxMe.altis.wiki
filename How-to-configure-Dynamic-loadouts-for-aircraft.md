@@ -2,7 +2,7 @@ Navigate to this file: Functions/server/WL2_processClientRequest.sqf
 
 useful links to help you: https://community.bistudio.com/wiki/Arma_3:_Vehicle_Loadouts , https://dev.arma3.com/post/oprep-vehicle-customization
 
-Open up the editor < virtual arsenal. On the right hand menu select the aircraft you want a custom loadout for and place it in the editor. Then select the aircraft and pylon loadout menu. Set the pylons to the loadout you would like to add to warlords. 
+Open up the editor < virtual arsenal. On the right hand menu select the aircraft you want a custom loadout for and place it in the editor. Then select the aircraft and pylon loadout menu(right click aircraft and select attributes at the bottom) . Set the pylons to the loadout you would like to add to warlords. 
 
 Below are direction from the wiki. The top part of this wiki code is already in Warlords Redux: Miller Edition so you'll only need to worry about pasting in the new loadout you want. 
 
