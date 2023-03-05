@@ -28,3 +28,6 @@ Your pylon loadout is now in the clipboard; go back to your text editor, and pas
 
 
 The loadout code is ready; you must assign the target vehicle to the _vehicle variable before calling it. 
+
+
+Note: if you try to manually put a weapon that the aircraft is not configured to carry it will error out. 
