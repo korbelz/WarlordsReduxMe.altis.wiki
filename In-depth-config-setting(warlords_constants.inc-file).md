@@ -298,7 +298,7 @@ not fully tested
 
 ### #define RD_TEAM_BALANCE_SPLIT 3  
 
-//Number of player split between teams before CP cutoff; default 3
+//Number of player split between teams before CP bonus payouts to lesser team; default 3
 
 
 ### #define RD_BASE_VALUE_ADJUSTMENT 10000  
