@@ -16,7 +16,7 @@ Remember to set the class name and side you want the new visual look to work for
 
  if (_className == "I_APC_tracked_03_cannon_F" && side _sender == WEST) then {
 
- 	if (KORB_VISUAL_ID_ACTIVE == 1) then {
+ 	.if (KORB_VISUAL_ID_ACTIVE == 1) then {
 
  	    [
 
