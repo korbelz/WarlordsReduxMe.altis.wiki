@@ -26,5 +26,9 @@
 - AI is more aggressive and can conduct limited counter attacks(same skill level though so no aimbot AI)
 - Random start times and weather(thanks Champ-1). 90% day starts. This is a configurable system.
 - Configurable Dynamic AI buddy system. 
-- Arsenal removed to prevent dupes/exploits. Customizable weapon crates(AAF crates) added to allow players to pick popular loadouts. 
+- Arsenal removed to prevent dupes/exploits. Customizable weapon crates(AAF crates) added to allow players to pick popular loadouts.
+- Adjusted datalinks for: UAV/UCAVS, T-140K, Rhino, Rhino UP.
+- Added an AI heliborne Quick Reaction Force(QRF) for sectors. Works like a bonus CP side mission for pilots.
+- Custom loadouts for aircraft added. Note: these are just "bonus" loadouts via the buy menu, default loadouts are still available
+- GIGACHAD visual ID system added so players can see a difference in cross faction equipment 
 - Full patch notes: can be found on main page in file: version_57.1.0XX.txt
