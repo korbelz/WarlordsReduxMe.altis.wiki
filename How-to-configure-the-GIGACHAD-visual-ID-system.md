@@ -13,11 +13,19 @@ Remember to set the class name and side you want the new visual look to work for
 ## example code
 
 //blue mora 
+
 if (_className == "I_APC_tracked_03_cannon_F" && side _sender == WEST) then {
+
 	if (KORB_VISUAL_ID_ACTIVE == 1) then {
+
 	    [
-    	     _asset, ["EAF_01",1], 
+
+    	     _asset, ["EAF_01",1],
+ 
 	     ["showBags",1,"showBags2",1,"showCamonetHull",0,"showCamonetTurret",0,"showTools",1,"showSLATHull",1,"showSLATTurret",1]
+
 	     ] call BIS_fnc_initVehicle;
+
 };
+
 };
