@@ -1,3 +1,7 @@
+## What is Miller Edition?
+
+Warlords Redux: Miller Edition is an infantry focused warlords game mode with armor and air playing supporting roles to infantry. Default settings are designed to be as difficult as possible without increasing the AI combat skills above "regular" skill setting.  
+
 ## Warlords Redux Miller Edition Feature List
 
 - Base line Redux with no additional scripts(Original Redux written by Jezuro) 
