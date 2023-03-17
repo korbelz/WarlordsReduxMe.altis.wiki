@@ -1,6 +1,6 @@
 ## Setting up object on the map 
 
-To get started you need to place a Game Logic item. This can be found under Assets > Systems > Logic Entities. When you place this object isn't center with where our runway will be ingame. 
+To get started you need to place a Game Logic item. This can be found under Assets > Systems > Logic Entities. When you place this object it isn't quite center with where our runway will be ingame. 
 
 Paste this code into the init field of your game logic
 ```
