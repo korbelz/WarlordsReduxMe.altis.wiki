@@ -1,5 +1,22 @@
 ## Setting up object on the map 
 
-map placement and code here
+To get started you need to place a Game Logic item. This can be found under Assets > Systems > Logic Entities. When you place this object isn't center with where our runway will be ingame. 
+
+Paste this code into the init field of your game logic
+```
+_dynamicAirport1 = "DynamicAirport_01_F" createVehicle position this;
+_dynamicAirport1 setdir 61.5;
+```
+
+all done, now just run the mission and open the map to check the position of your newly placed airport logic for the AI. 
 
 ## Troubleshooting tips
+
+the Dynamic airfield functions as an invisible aircraft carrier for AI to land if their aircraft is equipped with a tailhook. When placing the game logic it you'll need to take this into account. 
+
+AI will land at the reciprocal heading + 8 degrees of the setdir heading in code. 
+example: you need AI to land with a runway heading 230 degrees. (230 - 180) + 8 = 58 degrees for setdir
+
+AI pilots seem to land short of the outline of runway on map
+
+AI pilots/aircraft touchdown point can vary quite a bit. This is very noticeable when aircraft is damaged 
