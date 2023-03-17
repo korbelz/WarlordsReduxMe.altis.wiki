@@ -36,4 +36,6 @@ Warlords Redux: Miller Edition is an infantry focused warlords game mode with ar
 - Added an AI heliborne Quick Reaction Force(QRF) for sectors. Works like a bonus CP side mission for pilots.
 - Custom loadouts for aircraft added. Note: these are just "bonus" loadouts via the buy menu, default loadouts are still available. This is a configurable system.
 - GIGACHAD visual ID system added so players can see a difference in cross faction equipment. This is a configurable system. 
+- AI can land carrier capable aircraft at ammolofi.
+- KV-44 Blackfish tanker that allows air to air refueling
 - Full patch notes: can be found on main page in file: version_57.1.0XX.txt
