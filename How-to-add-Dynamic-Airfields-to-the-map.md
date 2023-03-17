@@ -20,3 +20,5 @@ example: you need AI to land with a runway heading 230 degrees. (230 - 180) + 8 
 AI pilots seem to land short of the outline of runway on map
 
 AI pilots/aircraft touchdown point can vary quite a bit. This is very noticeable when aircraft is damaged 
+
+AI will approach the runway at a very shallow angle so you may need to place the hide terrain tool in the editor to clear a path for them.    
