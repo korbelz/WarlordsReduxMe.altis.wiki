@@ -33,3 +33,14 @@ when playing as an admin. Press esc then the spectator button. This lets you fly
 ## I made a change to the AI spawn table. How do I see if its working?
 
 example: you changed the value of Kumas on the weighted spawn table but need to see it in action. Go to the warlords_constants file change the value of AI vics per zone to something really high like 20. Using this trick in just about 5 towns you can simulate how common Kumas might be for about 20 towns of normal gameplay.
+
+# Open Warlords
+## Cheat codes for faster testing
+[2,20000] call OWL_fnc_addFunds;
+
+When playing on a dedicated server you'll need to change the 2 to 'clientOwner' variable since all CP is done server side. TIP: put clientOwner in watch list for quick look up. 
+
+If you need to find an asset on the map from your asset list: player setPos getPos (OWL_playerAssets#0);
+
+Code to kill all indys in a zone for quick capping: {if ((side _x == Independent) and (alive _x)) Then {_x setDamage 1}} forEach (allUnits);
+
