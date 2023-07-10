@@ -53,7 +53,9 @@ example: requirements[]={"H"};
 
 "H" is the ID in zone setting for helipad
 
-Current zone ID as of writing: H = helipad A = Airfield W = Harbor S = Sea/naval zone C = Carrier
+Current zone IDs in default Warlords: H = helipad, A = Airfield, W = Harbor
+
+Current zone ID as of writing in Miller Edition: H = helipad, A = Airfield, W = Harbor, S = Sea/naval zone, F/E = Long Range Fire(Arty/MLRS), M = Mid range Fire, B = Bluefor Armor, G = Indy Armor, T = OPFOR Armor
 
 
 offset. This is only needed for items spawned in the defense menu it makes sure the item doesn't land on the player and kill them.
