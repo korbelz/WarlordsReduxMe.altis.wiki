@@ -20,3 +20,6 @@ South carrier = 8, AH not currently on the map but reserving the number
 North naval base = 9, H not currently on the map but reserving the number
 
 Kore Factory = 10, H not currently on the in-use but reserving the number
+
+example of this system in action for carrier use:
+https://github.com/korbelz/OWLKorb/blob/main/Server/clientRequests.sqf#L363
