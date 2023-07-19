@@ -86,6 +86,6 @@ You can remove items from this list by type // in front of them.
 
 If you make a change and get an error in game. Check your commas, every item in the list needs a comma at the end EXCEPT the last item on the list. No comma after the last item on the list. 
 
-redux example file: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/server/WL2_loadFactionClasses.sqf
+Redux example file: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/server/WL2_loadFactionClasses.sqf
 
 Open Warlords example files: https://github.com/korbelz/OWLKorb/blob/main/Server/sectorSpawnUnits.sqf
