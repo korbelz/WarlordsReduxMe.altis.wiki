@@ -62,11 +62,19 @@ offset. This is only needed for items spawned in the defense menu it makes sure 
 
 example: offset[]={0, 6, 0}; First value is left/right, 2nd value in forward back, last value is up/down. So that example code spawns the item 6 meters in front of the player.  
 
+Redux example file: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/requisitions.inc
+
+Open Warlords example file: https://github.com/korbelz/OWLKorb/blob/main/requisitions.hpp
+
 ## Warlords_constants.inc 
 
 this is the main adjustment file that has the mission specific settings.
 
 Most of these settings I've documented in the file itself. I've also copy/pasted it to a page on this wiki.
+
+Redux example file: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/warlords_constants.inc
+
+Open Warlords example file: https://github.com/korbelz/OWLKorb/blob/main/owl_constants.hpp
 
 ## WL2_loadfactioncclasses 
 
@@ -77,3 +85,7 @@ The numbers listed in this file are not a % chance of them spawning. Its a weigh
 You can remove items from this list by type // in front of them. 
 
 If you make a change and get an error in game. Check your commas, every item in the list needs a comma at the end EXCEPT the last item on the list. No comma after the last item on the list. 
+
+redux example file: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/server/WL2_loadFactionClasses.sqf
+
+Open Warlords example files: https://github.com/korbelz/OWLKorb/blob/main/Server/sectorSpawnUnits.sqf
