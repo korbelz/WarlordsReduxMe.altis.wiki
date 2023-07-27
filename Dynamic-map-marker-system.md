@@ -22,14 +22,23 @@ _serverdiscord = serverName;
 switch (_serverdiscord) do
 
 { 
+
 	case "Open Warlords":
+
 	{
+
     	_serverdiscord = "https://discord.gg/SBGrYUpvba"; 
+
 	};
+
 	case default 
+
 	{
+
 		_serverdiscord = "discord.gg/arma3";
+
 	};
+
 
 };
 
