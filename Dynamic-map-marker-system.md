@@ -1,5 +1,7 @@
 ## example of the Dynamic information map markers system, this system is designed to be used along with the "Choose your own Warlords" mode
 
+### I place this code in the server init file, but you can place it anywhere that it will be run a single time
+
 //dynamic map marker system
 
 
