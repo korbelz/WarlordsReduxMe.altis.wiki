@@ -59,26 +59,47 @@ _buglink = missionName;
 switch (_buglink) do
 
 { 
+
 	case "OWLKorb":
+
 	{
-    	_buglink = "https://github.com/korbelz/OWLKorb/issues"; 
+
+    	_buglink = "https://github.com/korbelz/OWLKorb/issues";
+ 
 	};
+
 	case "OWL":
+
 	{
+
     	_buglink = "https://github.com/aaannnndd/OWL/issues"; 
+
 	};
+
 	case "WarlordsReduxMe":
+
 	{
+
     	_buglink = "https://github.com/korbelz/WarlordsReduxMe.altis"; 
+
 	};
+
 	case "WarlordsReduxMav":
+
 	{
+
     	_buglink = "https://github.com/korbelz/WarlordsReduxMav.altis/issues"; 
+
 	};
-	case default 
+
+	case default
+ 
 	{
+
 		_buglink = "discord.gg/arma3";
+
 	};
+
 
 };
 
