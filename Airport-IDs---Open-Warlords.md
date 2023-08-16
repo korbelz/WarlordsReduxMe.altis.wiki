@@ -23,3 +23,6 @@ Kore Factory = 10, H not currently on the in-use but reserving the number
 
 example of this system in action for carrier use:
 https://github.com/korbelz/OWLKorb/blob/main/Server/clientRequests.sqf#L363
+
+airportID page on wiki: 
+https://community.bistudio.com/wiki/Arma:_Airport_IDs
