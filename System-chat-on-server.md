@@ -14,3 +14,6 @@ private _infotext = format ["Current mission is %1 server: %2 map: %3 ,  **Disco
 below is how to send a formatted message straight to the RPT file
 
 diag_log format ["Current mission is %1 on server %2", missionName, serverName];
+
+## example code
+https://github.com/korbelz/OWLKorb/blob/main/Server/sectorSpawnUnits.sqf#L9
