@@ -1,4 +1,6 @@
-This values are found in the warlords_constants.inc file which contains most of the values that can be edited quickly 
+This values are found in the warlords_constants.inc file which contains most of the values that can be edited quickly.
+
+These values are from Warlords Redux: Miller edition 
 
 ### #define WL_RESPAWN_MARKERS_CNT 20
 
