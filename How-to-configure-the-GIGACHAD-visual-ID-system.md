@@ -30,3 +30,6 @@ Remember to set the class name and side you want the new visual look to work for
 
  }; 
 ```
+
+## Example code
+https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/server/WL2_processClientRequest.sqf#L572
