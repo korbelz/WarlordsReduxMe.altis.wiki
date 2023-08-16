@@ -1,6 +1,7 @@
-Welcome to the WarlordsReduxMe.altis wiki!
+Welcome to the Warlords wiki!
 
-This wiki will give server admins a breakdown of all the adjustable "knobs" that are in warlords redux.
+This wiki started as a wiki specific to Warlords Redux: Miller edition and has been expanded to cover topics across multiple Warlords missions.
+
 
 Check the side bar for specific information.
 
