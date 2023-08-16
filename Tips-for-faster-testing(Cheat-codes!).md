@@ -44,3 +44,11 @@ If you need to find an asset on the map from your asset list: player setPos getP
 
 Code to kill all indys in a zone for quick capping: {if ((side _x == Independent) and (alive _x)) Then {_x setDamage 1}} forEach (allUnits);
 
+If you need to capture many sectors for testing it can be faster to open the sector init field in the editor and change ownership
+OWL_sectorParam_side
+		Indicates who owns the sector at the start of the game
+		0 - Unclaimed
+		1 - Competing side 1
+		2 - Competing side 2
+		3 - Defending side
+
