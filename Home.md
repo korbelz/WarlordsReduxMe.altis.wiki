@@ -48,6 +48,16 @@ GIGACHAD visual ID system(changes the look of vics): https://github.com/korbelz/
 
 Warlords map pack: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Warlords-Map-Pack
 
+## Warlords Community discord list
+coming soon
+
+## Warlords tutorial lists
+Youtube list: coming soon
+
+Written guides: coming soon
+
+Official discord posts: coming soon 
+
 
 
 Check the side bar for specific information.
