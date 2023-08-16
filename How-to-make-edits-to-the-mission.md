@@ -20,7 +20,7 @@ Open up the editor in arma 3 load the mission and play as MP to test the change 
 
 ## How to make edits on github
 
-I'm a github noob so might be a good idea to find a real guide, just a warning
+Better guidelines for making edits can be found here: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/CONTRIBUTING.md
 
 Go to the project page you want to make an edit for.
 
