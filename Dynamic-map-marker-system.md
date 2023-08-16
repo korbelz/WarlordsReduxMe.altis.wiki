@@ -116,3 +116,5 @@ _markerthree  setMarkerAlpha 0.30;
 _markerthree  setMarkerText _buglink; 
 
 
+## Link to use in a mission
+https://github.com/korbelz/OWLKorb/blob/main/Server/initServer.sqf#L105
