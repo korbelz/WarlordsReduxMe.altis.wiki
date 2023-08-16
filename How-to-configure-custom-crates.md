@@ -1,3 +1,5 @@
+This is a Warlords Redux: Miller Edition system
+
 Navigate to this file: 
 Functions/server/WL2_processClientRequest.sqf
 
