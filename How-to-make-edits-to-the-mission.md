@@ -66,6 +66,8 @@ Redux example file: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/r
 
 Open Warlords example file: https://github.com/korbelz/OWLKorb/blob/main/requisitions.hpp
 
+Warlords 2(redux) example file: https://github.com/Gamer-Dad/warlordsredux.altis/blob/master-altis/requisitions.hpp
+
 ## Warlords_constants.inc 
 
 this is the main adjustment file that has the mission specific settings.
@@ -75,6 +77,8 @@ Most of these settings I've documented in the file itself. I've also copy/pasted
 Redux example file: https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/warlords_constants.inc
 
 Open Warlords example file: https://github.com/korbelz/OWLKorb/blob/main/owl_constants.hpp
+
+Warlords 2(redux) example: https://github.com/Gamer-Dad/warlordsredux.altis/blob/master-altis/Functions/warlords_constants.inc
 
 ## WL2_loadfactioncclasses 
 
