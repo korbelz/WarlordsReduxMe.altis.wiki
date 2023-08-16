@@ -21,4 +21,12 @@ AI pilots seem to land short of the outline of runway on map
 
 AI pilots/aircraft touchdown point can vary quite a bit. This is very noticeable when aircraft is damaged 
 
-AI will approach the runway at a very shallow angle so you may need to place the hide terrain tool in the editor to clear a path for them.    
+AI will approach the runway at a very shallow angle so you may need to place the hide terrain tool in the editor to clear a path for them.   
+
+## background reading for airfields 
+
+info on airfields
+https://armadocs.gitlab.io/terrain/03project/3config/airstrips/
+
+wiki info on how to config a dynamic airfield
+https://community.bistudio.com/wiki/Arma_3:_Dynamic_Airport_Configuration 
