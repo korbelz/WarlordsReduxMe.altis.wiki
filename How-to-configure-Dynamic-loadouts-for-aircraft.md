@@ -31,3 +31,6 @@ The loadout code is ready; you must assign the target vehicle to the _vehicle va
 
 
 Note: if you try to manually put a weapon that the aircraft is not configured to carry it will error out. 
+
+## example code: 
+https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/server/WL2_processClientRequest.sqf#L205
