@@ -2,6 +2,12 @@ Welcome to the Warlords wiki!
 
 This wiki started as a wiki specific to Warlords Redux: Miller edition and has been expanded to cover topics across multiple Warlords missions.
 
+## Warlords projects Hosted on Github
+
+List of Warlords missions hosted on Github: 
+
+List of Warlords missions hosted on steam: coming soon
+
 ## Aircraft related 
 Aircraft spawning examples: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Aircraft-spawning-examples
 
