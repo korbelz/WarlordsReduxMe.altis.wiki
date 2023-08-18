@@ -57,7 +57,7 @@ Youtube list: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Youtube-list
 
 Written guides: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Written-Guides-for-Warlords
 
-Official discord posts: coming soon 
+Official discord posts: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Official-discord-posts
 
 
 
