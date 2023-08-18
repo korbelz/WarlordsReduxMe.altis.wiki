@@ -55,7 +55,7 @@ Discord list: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Warlords-Com
 ## Warlords tutorial lists
 Youtube list: coming soon
 
-Written guides: coming soon
+Written guides: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Written-Guides-for-Warlords
 
 Official discord posts: coming soon 
 
