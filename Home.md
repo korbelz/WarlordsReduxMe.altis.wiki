@@ -2,9 +2,9 @@ Welcome to the Warlords wiki!
 
 This wiki started as a wiki specific to Warlords Redux: Miller edition and has been expanded to cover topics across multiple Warlords missions.
 
-## Warlords projects Hosted on Github
+## Warlords projects Hosted on Github and Steam
 
-List of Warlords missions hosted on Github: 
+List of Warlords missions hosted on Github: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Warlords-missions-on-github
 
 List of Warlords missions hosted on steam: coming soon
 
