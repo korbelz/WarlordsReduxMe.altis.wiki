@@ -53,7 +53,7 @@ Warlords map pack: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Warlord
 Discord list: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Warlords-Community-discord-list
 
 ## Warlords tutorial lists
-Youtube list: coming soon
+Youtube list: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Youtube-list
 
 Written guides: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/Written-Guides-for-Warlords
 
