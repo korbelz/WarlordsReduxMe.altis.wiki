@@ -26,3 +26,9 @@ https://github.com/korbelz/OWLKorb/blob/main/Server/clientRequests.sqf#L363
 
 ## airportID page on wiki: 
 https://community.bistudio.com/wiki/Arma:_Airport_IDs
+
+## Maps with carriers:
+Warlords Redux Miller Edition: This mission currently spawns aircraft at the bottom of a ramp and you drive up to carrier https://github.com/korbelz/Warlords_Map_Pack/tree/main/WarlordsReduxMe
+
+Open Warlords Redux'd: This mission spawns aircraft on the carrier
+ https://github.com/korbelz/Warlords_Map_Pack/tree/main/OWLKorb
