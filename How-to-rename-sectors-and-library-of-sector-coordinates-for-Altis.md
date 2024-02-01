@@ -14,6 +14,14 @@ I currently place these new sectors at the start of WL2_sectorsInitClient.sqf. E
 
 https://github.com/korbelz/WarlordsReduxMe.altis/blob/main/Functions/client/WL2_sectorsInitClient.sqf
 
+# Method 2
+
+This method won't give you a "city" marker on the map but is quicker to setup.
+
+in the init field of the game logic for the sector place this code: 
+' this setVariable ["BIS_WL_name",  "Korbville"]; '
+
+
 # Library of coordinates for most sectors on Altis:
 [2949.7,11008,0] Fire base West
 
