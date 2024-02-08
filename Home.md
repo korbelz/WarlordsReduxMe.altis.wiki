@@ -39,6 +39,8 @@ How to rename sectors(mainly for redux): https://github.com/korbelz/WarlordsRedu
 
 System chat on a server: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/System-chat-on-server
 
+How to edit loadouts: https://github.com/korbelz/WarlordsReduxMe.altis/wiki/How-to-edit-default-loadouts
+
 
 ## Misc
 
