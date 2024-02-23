@@ -41,3 +41,7 @@ Cross faction UAVs working: https://discord.com/channels/105462288051380224/5193
 
 Warlords: Maverick: https://discord.com/channels/105462288051380224/519313739380686878/1000609805066575932
 
+What ChatGPT thinks about Warlords(part 1): https://discord.com/channels/105462288051380224/519313739380686878/1210691501785485373
+
+What ChatGPT thinks about Warlords(part 2): https://discord.com/channels/105462288051380224/519313739380686878/1210693778885709934
+
