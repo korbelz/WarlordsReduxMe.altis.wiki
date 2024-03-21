@@ -9,7 +9,6 @@ Warlords Redux: Miller Edition is an infantry focused warlords game mode with ar
    - Current tech tree unlocks: C - Carrier compatible, M - Mid range, S - naval weapons, F - Arty, E- MLRS, T - Opfor armor, B - Blufor armor
      G - Greenfor armor     
 - Team balance system that adjusts passive CP payouts. This is configurable.
-- Very basic anti-afk system
 - Fixed and rotary wing UAVs/UCAVs.
 - Cross Faction equipment
 - Tractors...they even come in multiple colors!
