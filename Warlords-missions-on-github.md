@@ -6,10 +6,6 @@ https://github.com/Gamer-Dad/warlordsredux.altis
 
 https://github.com/aaannnndd/OWL
 
-### Open Warlords Redux'd
-
-https://github.com/korbelz/OWLKorb
-
 ### Warlords Redux: Miller Edition
 
 https://github.com/korbelz/WarlordsReduxMe.altis
