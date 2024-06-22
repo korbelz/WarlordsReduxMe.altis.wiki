@@ -50,3 +50,6 @@ unzip the file to where you keep mission files for your server.
 
 It should work out of the box with no setup required. 
 
+Highly recommend using FASTER to host your own dedicated server. Playing Warlords on a dedicated server is the best way to play even if you are solo. 
+https://github.com/Foxlider/FASTER 
+
