@@ -13,21 +13,32 @@ you can also setup custom location markers to be map specfic with a switch state
 
 Example
 
-_worldname = worldName;  
+_worldname = worldName; 
+ 
 switch (_worldname) do
+
 {
+
 case "Altis":
+
 {
+
 _location = createLocation ["NameCity", [18803.1,22363.6,0], 30, 30];
 
 _location setText "Player town";
+
 }
+
 case "Malden":
+
 {
+
 _location = createLocation ["NameCity", [18803.1,22363.6,0], 30, 30];
 
 _location setText "Player town";
+
 }
+
 };
 
 
