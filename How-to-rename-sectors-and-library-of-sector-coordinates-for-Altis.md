@@ -9,6 +9,27 @@ Example:
 
 **_location setText "Player town";**
 
+you can also setup custom location markers to be map specfic with a switch statement
+
+Example
+
+_worldname = worldName;  
+switch (_worldname) do
+{
+case "Altis":
+{
+_location = createLocation ["NameCity", [18803.1,22363.6,0], 30, 30];
+
+_location setText "Player town";
+}
+case "Malden":
+{
+_location = createLocation ["NameCity", [18803.1,22363.6,0], 30, 30];
+
+_location setText "Player town";
+}
+};
+
 
 I currently place these new sectors at the start of WL2_sectorsInitClient.sqf. Example can be found here:
 
